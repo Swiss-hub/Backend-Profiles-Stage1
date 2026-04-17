@@ -1,0 +1,16 @@
+{
+  "name": "backend-wizards-stage1-profiles",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "pg": "^8.13.1",
+    "uuid": "^11.0.3"
+  }
+}
